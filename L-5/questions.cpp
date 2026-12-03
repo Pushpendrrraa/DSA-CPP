@@ -16,11 +16,30 @@ class questions{
 }
     }
 
-    
+    void q4(){
+        for(int i = 0; i<5; i++){
+            for(int j=i; j<=5; j++){
+                cout<<i<<" "<<j<<endl;
+            }
+        }
+    }
+
+    void q5(){
+        for (int i = 0; i < 5; i++)
+        {
+            for(int j = i; j<=5; j++){
+                if (i+j == 5){
+                    break;
+                }
+                cout<<i<<" "<<j <<endl;
+            }
+        }
+        
+    }
 };
 
 int main() {
     questions s1;
-    s1.q3();
+    s1.q5();
     return 0;
     };
